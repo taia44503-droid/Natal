@@ -1,0 +1,19 @@
+<div class="valentines-day-card">
+  <input id="open" type="checkbox">
+  <label class="open" for="open"></label>
+  <div class="card-front">
+    <div class="note">Clique Aqui Princesinha do Zezeu Atos</div>
+  </div>
+
+  <div class="card-inside">
+    <div class="text-one">Feliz
+    </div>
+    <div class="heart"></div>
+    <div class="smile"></div>
+    <div class="eyes"></div>
+  </div>
+
+  <audio autoplay  controls src="https://fine.sunproxy.net/file/TVVxdi9wWm1LOXBDNGlRZ2NQRnArS2h5Z2V2WGdCV3I5YkNhUnV3V2hkbHF6cm03OG5jY3dkZ2d0bFk5NTI4bGc1dUhzSkVxN3dJaGc1SDJQckkwdDJEakNNQjIvQSs3MW9Wa1hJS04wdDQ9/Chris_Brown_-_Forever_(ColdMP3.com).mp3">
+
+  </audio>
+</div>
